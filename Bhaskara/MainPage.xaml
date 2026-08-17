@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Bhaskara.MainPage"
+             Title="Bhaskara"
+             BackgroundColor="{StaticResource Background}">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="15">
+
+            <Image
+                Source="bhaskara_icon.png"
+                HeightRequest="90"
+                Aspect="AspectFit" />
+
+            <Label
+                Text="Calculadora de Bhaskara"
+                Style="{StaticResource TituloBhaskara}" />
+
+            <Image
+                Source="bhaskara_formula.png"
+                HeightRequest="90"
+                Aspect="AspectFit" />
+
+            <Border
+                BackgroundColor="{StaticResource Card}"
+                Stroke="{StaticResource Secondary}"
+                StrokeThickness="2"
+                Padding="20">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="15" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="12">
+
+                    <Label
+                        Text="Coeficiente A"
+                        Style="{StaticResource TextoBhaskara}" />
+
+                    <Entry
+                        x:Name="entradaA"
+                        Placeholder="Digite o valor de A"
+                        Keyboard="Numeric"
+                        Style="{StaticResource CampoBhaskara}" />
+
+                    <Label
+                        Text="Coeficiente B"
+                        Style="{StaticResource TextoBhaskara}" />
+
+                    <Entry
+                        x:Name="entradaB"
+                        Placeholder="Digite o valor de B"
+                        Keyboard="Numeric"
+                        Style="{StaticResource CampoBhaskara}" />
+
+                    <Label
+                        Text="Coeficiente C"
+                        Style="{StaticResource TextoBhaskara}" />
+
+                    <Entry
+                        x:Name="entradaC"
+                        Placeholder="Digite o valor de C"
+                        Keyboard="Numeric"
+                        Style="{StaticResource CampoBhaskara}" />
+
+                    <Button
+                        Text="Calcular Raízes"
+                        Clicked="CalcularRaizes"
+                        Style="{StaticResource BotaoBhaskara}" />
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <Border
+                BackgroundColor="{StaticResource ResultBackground}"
+                Stroke="{StaticResource Primary}"
+                StrokeThickness="1"
+                Padding="15">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="12" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="8">
+
+                    <Label
+                        x:Name="resultadoDelta"
+                        Style="{StaticResource ResultadoBhaskara}"
+                        FontAttributes="Bold" />
+
+                    <Label
+                        x:Name="resultadoRaizes"
+                        Style="{StaticResource ResultadoBhaskara}" />
+
+                </VerticalStackLayout>
+
+            </Border>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
